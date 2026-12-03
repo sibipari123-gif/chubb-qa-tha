@@ -1,0 +1,41 @@
+{
+  "label": "GET /api/admin/claims (admin)",
+  "status": 200,
+  "count": 64,
+  "sample": [
+    {
+      "claimId": "6c5dea58-dbf7-4bf8-b1c2-0e27b687bad9",
+      "userId": "f0a1317f-6027-4ecf-b3fe-de116b8985e7",
+      "incidentDate": "2026-02-15",
+      "incidentLocation": "12 Harbour Street, Singapore 590ac2b7",
+      "description": "Water damage to the basement caused by a burst pipe (590ac2b7)",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:22:56.171882Z",
+      "updatedAt": "2026-12-03T04:22:56.171882Z"
+    },
+    {
+      "claimId": "10e2f7c6-9628-40b7-84f7-8fdf5d244eee",
+      "userId": "f0a1317f-6027-4ecf-b3fe-de116b8985e7",
+      "incidentDate": "2026-02-15",
+      "incidentLocation": "12 Harbour Street, Singapore 92f00eb8",
+      "description": "Water damage to the basement caused by a burst pipe (92f00eb8)",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:15:11.297382Z",
+      "updatedAt": "2026-12-03T04:15:11.297382Z"
+    },
+    {
+      "claimId": "dd8f60f6-5d20-4ae7-83e4-9d86dee8cb3c",
+      "userId": "f0a1317f-6027-4ecf-b3fe-de116b8985e7",
+      "incidentDate": "2026-02-15",
+      "incidentLocation": "12 Harbour Street, Singapore 1f2d1dc9",
+      "description": "Water damage to the basement caused by a burst pipe (1f2d1dc9)",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:15:10.908082Z",
+      "updatedAt": "2026-12-03T04:15:10.908082Z"
+    }
+  ],
+  "note": "Expected 200 with every claim visible to an administrator."
+}

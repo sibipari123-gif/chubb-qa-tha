@@ -1,0 +1,27 @@
+{
+  "label": "PATCH /api/admin/claims/{id}/status SUBMITTED → CLOSED",
+  "status": 500,
+  "headers": {
+    "x-correlation-id": "be78fbd9-9173-47f2-8ef0-e3b95f06bc89",
+    "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "set-cookie": "XSRF-TOKEN=<redacted>",
+    "x-content-type-options": "nosniff",
+    "x-xss-protection": "0",
+    "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+    "pragma": "no-cache",
+    "expires": "0",
+    "x-frame-options": "DENY",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "date": "Thu, 03 Dec 2026 04:59:52 GMT",
+    "connection": "close"
+  },
+  "bodyLength": 156,
+  "body": {
+    "timestamp": "2026-12-03T04:59:52.126Z",
+    "status": 500,
+    "error": "Internal Server Error",
+    "path": "/api/admin/claims/2f8c516f-8765-41b3-9412-e544971bc709/status"
+  },
+  "note": "DEF-004: expected 400 ProblemDetail, actual 500 on the invalid transition."
+}

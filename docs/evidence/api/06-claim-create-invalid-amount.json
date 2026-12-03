@@ -1,0 +1,31 @@
+{
+  "label": "POST /api/claims with claimAmount 0",
+  "status": 400,
+  "headers": {
+    "x-correlation-id": "ed05c12b-0b55-4674-ac94-65cc0c07af49",
+    "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "set-cookie": "XSRF-TOKEN=<redacted>",
+    "x-content-type-options": "nosniff",
+    "x-xss-protection": "0",
+    "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+    "pragma": "no-cache",
+    "expires": "0",
+    "x-frame-options": "DENY",
+    "content-type": "application/problem+json",
+    "transfer-encoding": "chunked",
+    "date": "Thu, 03 Dec 2026 04:59:51 GMT",
+    "connection": "close"
+  },
+  "bodyLength": 217,
+  "body": {
+    "detail": "Validation failed",
+    "instance": "/api/claims",
+    "status": 400,
+    "title": "Validation Error",
+    "type": "https://api.demo-app.com/errors/validation-error",
+    "errors": [
+      "claimAmount: must be greater than or equal to 0.01"
+    ]
+  },
+  "note": "Expected 400 ProblemDetail with title \"Validation Error\"."
+}

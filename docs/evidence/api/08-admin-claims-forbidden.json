@@ -1,0 +1,23 @@
+{
+  "label": "GET /api/admin/claims as claimant",
+  "status": 403,
+  "headers": {
+    "x-correlation-id": "ffb1cccd-4f54-4868-ae1a-21556d4eeb9d",
+    "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "set-cookie": "XSRF-TOKEN=<redacted>",
+    "www-authenticate": "Bearer error=\"insufficient_scope\", error_description=\"The request requires higher privileges than provided by the access token.\", error_uri=\"https://tools.ietf.org/html/rfc6750#section-3.1\"",
+    "x-content-type-options": "nosniff",
+    "x-xss-protection": "0",
+    "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+    "pragma": "no-cache",
+    "expires": "0",
+    "x-frame-options": "DENY",
+    "content-length": "0",
+    "date": "Thu, 03 Dec 2026 04:59:51 GMT",
+    "keep-alive": "timeout=60",
+    "connection": "keep-alive"
+  },
+  "bodyLength": 0,
+  "body": "",
+  "note": "DEF-006: expected 403 ProblemDetail (application/problem+json), actual 403 with an empty body and no Content-Type."
+}

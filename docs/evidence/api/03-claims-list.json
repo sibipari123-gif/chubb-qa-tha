@@ -1,0 +1,528 @@
+{
+  "label": "GET /api/claims (claimant)",
+  "status": 200,
+  "headers": {
+    "x-correlation-id": "285523fc-ea8e-4f6a-ad8e-75eae7d9137b",
+    "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "set-cookie": "XSRF-TOKEN=<redacted>",
+    "x-content-type-options": "nosniff",
+    "x-xss-protection": "0",
+    "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+    "pragma": "no-cache",
+    "expires": "0",
+    "x-frame-options": "DENY",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "date": "Thu, 03 Dec 2026 04:59:51 GMT",
+    "keep-alive": "timeout=60",
+    "connection": "keep-alive"
+  },
+  "bodyLength": 15279,
+  "body": [
+    {
+      "claimId": "1c8b71b4-97ff-4bb2-974b-aeead046a545",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref c3ae7a9f) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:59:43.571648Z"
+    },
+    {
+      "claimId": "b9b7dbcf-5805-4c8a-8364-2b824469aea2",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref ddb27db9) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:59:43.299996Z"
+    },
+    {
+      "claimId": "8a1636cc-0e11-46ae-9dde-5e6f96664b15",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref e0926038) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:59:43.070651Z"
+    },
+    {
+      "claimId": "38b4a357-8b75-4022-b0ef-0a297a04ccd3",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref ee0b95ab) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:59:42.018481Z"
+    },
+    {
+      "claimId": "c44868ee-1add-4168-92e9-3d5705f244dc",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref baa1e1e5) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:59:41.153199Z"
+    },
+    {
+      "claimId": "910b3cf3-1f40-4dcf-ae9b-137667985948",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref c8b2f2c1) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:59:40.398114Z"
+    },
+    {
+      "claimId": "2e2077d1-fe24-4c7b-b64f-ac0396e959eb",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref a70d7c51) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:59:39.332228Z"
+    },
+    {
+      "claimId": "a322bc60-d46e-443b-956b-c5f35d92b08c",
+      "incidentDate": "2026-02-15",
+      "description": "Warehouse pallet collapse (ref ec7ee604) damaged stock",
+      "claimAmount": 4321,
+      "status": "UNDER_REVIEW",
+      "createdAt": "2026-12-03T04:49:14.770475Z"
+    },
+    {
+      "claimId": "7e481754-c08b-4337-a5b7-6a409e4f7502",
+      "incidentDate": "2026-02-15",
+      "description": "Ceiling leak (ref 338d4468) damaged the study desk and carpet",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:49:12.661843Z"
+    },
+    {
+      "claimId": "cb8a116a-a693-4c6b-be15-ee0bf0232103",
+      "incidentDate": "2026-02-15",
+      "description": "Storm damage (ref ddcfd04b) to the shopfront awning",
+      "claimAmount": 987.65,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:49:09.201688Z"
+    },
+    {
+      "claimId": "25d0d13f-2e4e-47cb-8b81-4a0c9affc6e4",
+      "incidentDate": "2026-02-15",
+      "description": "Kitchen flooding (ref da2f36aa) after a pipe burst under the sink",
+      "claimAmount": 1234.56,
+      "status": "UNDER_REVIEW",
+      "createdAt": "2026-12-03T04:49:08.739833Z"
+    },
+    {
+      "claimId": "204835ad-ce47-40dc-ab35-d916b85374cf",
+      "incidentDate": "2026-02-15",
+      "description": "Warehouse pallet collapse (ref 26901ef0) damaged stock",
+      "claimAmount": 4321,
+      "status": "UNDER_REVIEW",
+      "createdAt": "2026-12-03T04:48:51.64586Z"
+    },
+    {
+      "claimId": "baf13fa5-40e0-4e4d-9501-d28c15712276",
+      "incidentDate": "2026-02-15",
+      "description": "Ceiling leak (ref dad17955) damaged the study desk and carpet",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:48:49.893817Z"
+    },
+    {
+      "claimId": "50969d65-e4b0-4ff9-8d3b-ebcc21d7cf98",
+      "incidentDate": "2026-02-15",
+      "description": "Storm damage (ref 8406838b) to the shopfront awning",
+      "claimAmount": 987.65,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:48:47.070178Z"
+    },
+    {
+      "claimId": "88115c34-0fd8-4290-b307-cb49f72739e4",
+      "incidentDate": "2026-02-15",
+      "description": "Amount below the documented minimum of 10",
+      "claimAmount": 5,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:48:46.706199Z"
+    },
+    {
+      "claimId": "570e75fd-0de5-434b-914a-0ad7a862c7b7",
+      "incidentDate": "2026-02-15",
+      "description": "Kitchen flooding (ref f40210fe) after a pipe burst under the sink",
+      "claimAmount": 1234.56,
+      "status": "UNDER_REVIEW",
+      "createdAt": "2026-12-03T04:48:46.656866Z"
+    },
+    {
+      "claimId": "5af688c5-71c0-48dc-a72a-1b1c88d30a49",
+      "incidentDate": "2026-02-15",
+      "description": "Warehouse pallet collapse (ref ddc84b84) damaged stock",
+      "claimAmount": 4321,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:48:06.445518Z"
+    },
+    {
+      "claimId": "caf7c852-cfde-4660-b102-21ddd878d236",
+      "incidentDate": "2026-02-15",
+      "description": "Ceiling leak (ref ab33ce3d) damaged the study desk and carpet",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:48:04.478497Z"
+    },
+    {
+      "claimId": "054f4379-fc33-49f8-88bc-262744a7d741",
+      "incidentDate": "2026-02-15",
+      "description": "Storm damage (ref b4e2e494) to the shopfront awning",
+      "claimAmount": 987.65,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:47:59.842156Z"
+    },
+    {
+      "claimId": "c75140f7-474c-4a26-98e7-df6722a28e72",
+      "incidentDate": "2026-02-15",
+      "description": "Amount below the documented minimum of 10",
+      "claimAmount": 5,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:47:59.446212Z"
+    },
+    {
+      "claimId": "b8bbad49-7b31-4d89-a3b8-1b5d0932216c",
+      "incidentDate": "2026-02-15",
+      "description": "Kitchen flooding (ref 014eab9f) after a pipe burst under the sink",
+      "claimAmount": 1234.56,
+      "status": "UNDER_REVIEW",
+      "createdAt": "2026-12-03T04:47:59.379119Z"
+    },
+    {
+      "claimId": "6d8331c4-4b6e-4b60-9857-f4e8c37a97b1",
+      "incidentDate": "2026-02-15",
+      "description": "Ceiling leak (ref 746943f9) damaged the study desk and carpet",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:47:18.170207Z"
+    },
+    {
+      "claimId": "f8ff98c7-2a88-4847-a056-606f2c2ce1fb",
+      "incidentDate": "2026-02-15",
+      "description": "Storm damage (ref 216762a5) to the shopfront awning",
+      "claimAmount": 987.65,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:47:15.342027Z"
+    },
+    {
+      "claimId": "656a746e-0d75-4939-98d6-9562bf0890cd",
+      "incidentDate": "2026-02-15",
+      "description": "Amount below the documented minimum of 10",
+      "claimAmount": 5,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:47:14.783439Z"
+    },
+    {
+      "claimId": "ca20c17d-f966-4ce6-b1be-8c631d747a21",
+      "incidentDate": "2026-02-15",
+      "description": "Kitchen flooding (ref a9ba8924) after a pipe burst under the sink",
+      "claimAmount": 1234.56,
+      "status": "UNDER_REVIEW",
+      "createdAt": "2026-12-03T04:47:14.705424Z"
+    },
+    {
+      "claimId": "7e0d938d-2a06-4758-8936-ff598af02657",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref e0af2ee7) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:45:51.809064Z"
+    },
+    {
+      "claimId": "529eb5b0-afaf-4ae1-8234-565f6d1afb5f",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref c47bac40) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:45:51.56961Z"
+    },
+    {
+      "claimId": "6be45ae1-2458-4e55-b6bb-c3bcd90bca0e",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref 34d76a6e) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:45:51.35808Z"
+    },
+    {
+      "claimId": "c1cd5a9b-bd2c-4885-b406-6616094b5d1b",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref 44d62290) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:45:50.761739Z"
+    },
+    {
+      "claimId": "728e4888-10b8-4380-a20d-fc99b052c395",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref 647b8f17) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:45:50.385431Z"
+    },
+    {
+      "claimId": "b1a58f7c-8427-493f-9e74-78e1587e3d8f",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref 78a51f48) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:45:49.813174Z"
+    },
+    {
+      "claimId": "4450d87c-2796-4d58-bd9e-349f806e64ca",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref 69b996a4) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:45:49.503293Z"
+    },
+    {
+      "claimId": "998e0fdf-815d-41ef-9201-a90fefaf305e",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref b9c1fad1) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:45:48.750412Z"
+    },
+    {
+      "claimId": "0e3ecc7e-d458-4bb3-b80a-dde2584e05f4",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref a7c9b691) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:45:42.827034Z"
+    },
+    {
+      "claimId": "f444fbe0-d06a-4665-8b71-963ce8f69902",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref efc327e2) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:45:41.17329Z"
+    },
+    {
+      "claimId": "21b8f571-7e77-4135-995b-275ff840ffee",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref c3117527) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "UNDER_REVIEW",
+      "createdAt": "2026-12-03T04:45:38.595317Z"
+    },
+    {
+      "claimId": "2a04e5d8-ed02-46c4-8d49-6844fcb70cbf",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref 5eb68113) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:45:21.167793Z"
+    },
+    {
+      "claimId": "0ec355f1-7f70-4984-af43-69db29d3efee",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref 5bf2ffd4) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:45:20.924657Z"
+    },
+    {
+      "claimId": "6af8c4f2-2faf-4cd3-baff-f9eda101dd30",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref 6de3a11c) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:45:20.73083Z"
+    },
+    {
+      "claimId": "c4334b0c-4a43-4257-8e41-8c08d94d508c",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref ce694cd9) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:45:19.800628Z"
+    },
+    {
+      "claimId": "647e2d5e-c0cb-4024-93c2-2ce51cd50c8e",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref 1ebf72c3) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:45:19.20152Z"
+    },
+    {
+      "claimId": "a2cfdbc0-fab6-4048-ac0a-8416979b776b",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref 1e2d7a47) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:45:17.083753Z"
+    },
+    {
+      "claimId": "36627590-8808-4300-a0aa-740fd545b17d",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref a68bd431) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:45:16.154704Z"
+    },
+    {
+      "claimId": "557f8c94-d7c2-41cf-a02a-07a52ecbb9fe",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref f65eb2fe) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:45:14.351681Z"
+    },
+    {
+      "claimId": "5bb02bf4-5a37-41d6-83c8-4258a295dd75",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref 82475778) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:44:59.509435Z"
+    },
+    {
+      "claimId": "1632a42d-c52e-48e9-b710-aafb5653bdb4",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref 8a157566) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:44:56.978353Z"
+    },
+    {
+      "claimId": "831aaaef-8605-49fe-b1cc-1e45d5fa7b7d",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage (ref 675fd213) to the basement caused by a burst pipe",
+      "claimAmount": 1234.56,
+      "status": "UNDER_REVIEW",
+      "createdAt": "2026-12-03T04:44:53.786865Z"
+    },
+    {
+      "claimId": "8b267ec1-cdcb-4b9f-85f5-7a4052d4f01f",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage to the basement caused by a burst pipe (86552973)",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:39:41.37851Z"
+    },
+    {
+      "claimId": "d5e5c9d9-b4d3-48e5-9433-b52aa646fec7",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage to the basement caused by a burst pipe (1ea90123)",
+      "claimAmount": 1234.56,
+      "status": "UNDER_REVIEW",
+      "createdAt": "2026-12-03T04:39:29.791484Z"
+    },
+    {
+      "claimId": "4f73bf20-9a15-44ce-a449-b67bac040807",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage to the basement caused by a burst pipe (4d69c3d5)",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:35:26.784373Z"
+    },
+    {
+      "claimId": "10ac2799-f77a-4413-9fa0-21a85f3e6aeb",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage to the basement caused by a burst pipe (adabe18e)",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:35:04.683325Z"
+    },
+    {
+      "claimId": "e7f64139-4a54-4729-88c8-ea49d4c595f2",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage to the basement caused by a burst pipe (c2b4c26a)",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:31:23.149293Z"
+    },
+    {
+      "claimId": "a9ded708-1c3c-4b7f-a3fb-d6f222d3c387",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage to the basement caused by a burst pipe (9439a1bb)",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:30:40.879958Z"
+    },
+    {
+      "claimId": "6c5dea58-dbf7-4bf8-b1c2-0e27b687bad9",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage to the basement caused by a burst pipe (590ac2b7)",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:22:56.171882Z"
+    },
+    {
+      "claimId": "10e2f7c6-9628-40b7-84f7-8fdf5d244eee",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage to the basement caused by a burst pipe (92f00eb8)",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:15:11.297382Z"
+    },
+    {
+      "claimId": "dd8f60f6-5d20-4ae7-83e4-9d86dee8cb3c",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage to the basement caused by a burst pipe (1f2d1dc9)",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:15:10.908082Z"
+    },
+    {
+      "claimId": "f3bbc5af-6366-481d-8e70-5569a5f4dfa8",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage to the basement caused by a burst pipe (06c70426)",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:15:10.580854Z"
+    },
+    {
+      "claimId": "36286446-6171-4945-aeab-f7adc4089d9f",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage to the basement caused by a burst pipe (92b414ad)",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:15:09.287913Z"
+    },
+    {
+      "claimId": "91051742-a310-4f9c-9624-ef23470578ba",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage to the basement caused by a burst pipe (8f2637c0)",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:15:08.469173Z"
+    },
+    {
+      "claimId": "5fdb241b-cab4-4832-ab41-07553e16adc5",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage to the basement caused by a burst pipe (c6991585)",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:15:06.74622Z"
+    },
+    {
+      "claimId": "5ec4e746-7c0e-4bce-9598-315fc7e214e0",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage to the basement caused by a burst pipe (83a2bb6a)",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:15:05.77666Z"
+    },
+    {
+      "claimId": "de9211a4-33e4-4c05-a26d-c485cc5243b3",
+      "incidentDate": "2026-02-15",
+      "description": "Water damage to the basement caused by a burst pipe (2225bdd7)",
+      "claimAmount": 1234.56,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:15:00.076924Z"
+    },
+    {
+      "claimId": "016efc76-0f15-4cb2-9742-b7d1f9729365",
+      "incidentDate": "2026-02-15",
+      "description": "Smoke test claim created by the QA harness",
+      "claimAmount": 99.5,
+      "status": "SUBMITTED",
+      "createdAt": "2026-12-03T04:14:34.321071Z"
+    }
+  ],
+  "note": "Expected 200 array of claim summaries."
+}
