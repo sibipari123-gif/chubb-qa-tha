@@ -1,6 +1,40 @@
-﻿.env
-.env.test
-.env.local
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node / Next.js
 node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Java / Maven
+target/
+*.class
+
+# Playwright
 test-results/
 playwright-report/
+blob-report/
+playwright/.cache/
+tests/e2e/.auth/
+.auth/
+
+# Raw Playwright artifacts; selected evidence is committed under docs/evidence
+docs/evidence/playwright-artifacts/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

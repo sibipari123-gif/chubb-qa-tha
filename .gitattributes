@@ -1,0 +1,6 @@
+# Keep shell scripts LF so they run unchanged inside Linux containers,
+# regardless of the Windows host's core.autocrlf setting.
+* text=auto eol=lf
+*.png binary
+*.webm binary
+*.jar binary
