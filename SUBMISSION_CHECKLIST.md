@@ -79,8 +79,10 @@ Executed 3 December 2026 against the running stack:
 
 - Full run log: [`docs/evidence/playwright-run.txt`](docs/evidence/playwright-run.txt)
 - API request/response evidence: [`docs/evidence/api`](docs/evidence/api) and [`api-summary.md`](docs/evidence/api-summary.md)
-- UI screenshots and videos: [`docs/evidence/ui`](docs/evidence/ui)
+- UI screenshots and videos: [`docs/evidence/ui`](https://github.com/sibipari123-gif/chubb-qa-tha/tree/main/docs/evidence/ui)
 - Defect-specific evidence: [`docs/evidence/defects`](docs/evidence/defects)
+
+The four defect tests execute real assertions and genuinely fail; `test.fail()` only classifies those failures as expected so a new regression cannot hide behind a permanently red suite. Removing the annotation after a fix turns each one into a normal passing test.
 
 The four API tests marked as expected failures document DEF-001, DEF-003, DEF-004 and DEF-006. They will turn into normal failing tests once the corresponding fix lands, so a regression cannot be hidden. DEF-005 is documented from configuration and service-log evidence because the verification host could not run Kafka, ZooKeeper and Debezium alongside the rest of the stack.
 
