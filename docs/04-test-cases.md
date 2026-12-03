@@ -1,6 +1,6 @@
 # Test Cases
 
-Template fields: ID, title, priority, type, preconditions, test data, steps, expected result, automation reference.
+Template fields: ID, title, priority, type, preconditions, steps, expected result, automation reference. Shared test data is listed below; case-specific values are stated in the steps.
 
 ## Test data
 
@@ -57,3 +57,15 @@ Template fields: ID, title, priority, type, preconditions, test data, steps, exp
 | TC-MAN-01 | Session expiry handling | P2 | Negative | Log in, wait for the 5-minute access cookie to expire, then navigate to `/claims`. | User is redirected to `/login?session_expired=true` and sees the expiry message; no crash loop. |
 | TC-MAN-02 | Claim status cannot be changed after CLOSED | P2 | Negative | Move a claim to `CLOSED` as admin, reload `/admin/claims`. | No status options are offered for the closed claim (`--` or disabled control). |
 | TC-MAN-03 | Real-time status update | P2 | Negative | With the default `start-infra.sh` + `start-app.sh` path, change a claim status in a second browser while the claimant watches `/claims`. | Claimant row updates without a manual refresh. Known configuration defect DEF-005: events are not published because CDC is enabled without Debezium. |
+
+## Execution summary
+
+Executed 3 December 2026 against the running stack (Chromium, one worker):
+
+| Area | Cases | Passed | Expected failures | Notes |
+|---|---|---|---|---|
+| UI automated | 8 tests (cover TC-UI-01 … TC-UI-10) | 8 | 0 | TC-UI-08 and TC-UI-10 share the claims-list test; all eight tests passed |
+| API automated | 16 tests (TC-API-01 … TC-API-16) | 12 | 4 | TC-API-12, 13, 15 and 16 assert DEF-001, DEF-004, DEF-003 and DEF-006 respectively and are marked `test.fail()` |
+| Manual | TC-MAN-01 … TC-MAN-03 | — | — | TC-MAN-03 was observed during defect analysis and supports DEF-005; TC-MAN-01 and TC-MAN-02 are documented for follow-up |
+
+The full run log is at [`docs/evidence/playwright-run.txt`](evidence/playwright-run.txt).

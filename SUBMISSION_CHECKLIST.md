@@ -102,6 +102,10 @@ npm test
 
 Expected result: 24 passed, 0 failed, ~20 s with one worker. The README documents the exact host/JVM configuration used for this run, including the production UI build and the two environment variables that point the browser at the BFF.
 
+## Upload package
+
+For portals that accept files rather than a repository link, an upload-ready bundle mirrors the requested set: the five documents and this checklist, `playwright.config.ts`, `tests/e2e`, `tests/api`, `tests/support` (imported by both suites), and the JSON API evidence. Videos, screenshots, `node_modules`, `target` and `.git` are excluded; the public repository remains the authoritative copy with the full evidence and history.
+
 ## Known limitations and disclosures
 
 - The Docker VM on the verification host was capped at ~2 GB, so Kafka/ZooKeeper/Debezium were not part of the final run. DEF-005 evidence is configuration- and log-based, with an earlier Kafka observation recorded.
