@@ -1,7 +1,7 @@
 {
   "label": "GET /api/admin/claims (admin)",
   "status": 200,
-  "count": 64,
+  "count": 75,
   "sample": [
     {
       "claimId": "6c5dea58-dbf7-4bf8-b1c2-0e27b687bad9",

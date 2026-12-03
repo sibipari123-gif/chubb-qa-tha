@@ -2,7 +2,7 @@
   "label": "GET /api/claims without a session",
   "status": 401,
   "headers": {
-    "x-correlation-id": "655bde77-8144-4b7b-b9fe-0b75c8f38287",
+    "x-correlation-id": "67800ab2-a9f2-46c6-9bfc-20b65b939e57",
     "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
     "set-cookie": "XSRF-TOKEN=<redacted>",
     "www-authenticate": "Bearer resource_metadata=\"http://localhost:8090/.well-known/oauth-protected-resource\"",
@@ -13,7 +13,7 @@
     "expires": "0",
     "x-frame-options": "DENY",
     "content-length": "0",
-    "date": "Thu, 03 Dec 2026 04:59:51 GMT",
+    "date": "Thu, 03 Dec 2026 05:03:24 GMT",
     "keep-alive": "timeout=60",
     "connection": "keep-alive"
   },

@@ -93,7 +93,7 @@ No `@ExceptionHandler` maps `IllegalStateException`, so Spring falls back to its
 
 1. `POST /api/admin/dashboard/flush-cache` (204).
 2. `GET /api/admin/dashboard/stats` → miss (`cacheHit: false`), which populates Redis.
-3. `GET /api/admin/dashboard/stats` again immediately, inside the 10-minute TTL.
+3. `GET /api/admin/dashboard/stats` again immediately, inside the 5-minute TTL.
 4. Inspect the claims-service log and the Redis key `dashboard:stats`.
 
 **Expected result**

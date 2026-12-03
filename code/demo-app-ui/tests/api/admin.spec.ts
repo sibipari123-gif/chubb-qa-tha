@@ -186,7 +186,7 @@ test.describe('Admin API and authorisation', () => {
 
         // The first read is a miss, so it repopulates the cache.
         expect(first.cacheHit).toBe(false);
-        // The second read is inside the 10-minute TTL and must be served from Redis.
+        // The second read is inside the 5-minute TTL and must be served from Redis.
         expect(second.cacheHit).toBe(true);
         expect(second.totalClaims).toBe(first.totalClaims);
       } finally {

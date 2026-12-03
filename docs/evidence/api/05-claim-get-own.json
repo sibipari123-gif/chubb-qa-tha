@@ -1,8 +1,8 @@
 {
-  "label": "GET /api/claims/2f8c516f… (owner)",
+  "label": "GET /api/claims/3fd1376f… (owner)",
   "status": 200,
   "headers": {
-    "x-correlation-id": "0f6e6367-c566-4a62-a16e-d37ad50a8314",
+    "x-correlation-id": "5fdf4ce9-4a21-4394-95c9-2a3201a64dcd",
     "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
     "set-cookie": "XSRF-TOKEN=<redacted>",
     "x-content-type-options": "nosniff",
@@ -13,21 +13,21 @@
     "x-frame-options": "DENY",
     "content-type": "application/json",
     "transfer-encoding": "chunked",
-    "date": "Thu, 03 Dec 2026 04:59:51 GMT",
+    "date": "Thu, 03 Dec 2026 05:03:25 GMT",
     "keep-alive": "timeout=60",
     "connection": "keep-alive"
   },
   "bodyLength": 390,
   "body": {
-    "claimId": "2f8c516f-8765-41b3-9412-e544971bc709",
+    "claimId": "3fd1376f-d279-49c1-b8d1-cf55f754f6ab",
     "userId": "f0a1317f-6027-4ecf-b3fe-de116b8985e7",
     "incidentDate": "2026-02-15",
-    "incidentLocation": "21 Marina Way, Singapore 9e067108",
-    "description": "Kitchen flooding (ref 9e067108) after a pipe burst under the sink",
+    "incidentLocation": "21 Marina Way, Singapore f6362e5c",
+    "description": "Kitchen flooding (ref f6362e5c) after a pipe burst under the sink",
     "claimAmount": 1234.56,
     "status": "SUBMITTED",
-    "createdAt": "2026-12-03T04:59:51.795398Z",
-    "updatedAt": "2026-12-03T04:59:51.795398Z"
+    "createdAt": "2026-12-03T05:03:25.596815Z",
+    "updatedAt": "2026-12-03T05:03:25.596815Z"
   },
   "note": "Expected 200 full claim."
 }

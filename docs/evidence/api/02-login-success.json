@@ -2,7 +2,7 @@
   "label": "POST /api/auth/login (claimant)",
   "status": 200,
   "headers": {
-    "x-correlation-id": "c3ba6a4e-bf7c-462c-b661-1ebfb2f0aaf8",
+    "x-correlation-id": "b605d1e9-c050-4e00-b65e-5dae0b513357",
     "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
     "set-cookie": "XSRF-TOKEN=<redacted>",
     "x-content-type-options": "nosniff",
@@ -13,7 +13,7 @@
     "x-frame-options": "DENY",
     "content-type": "application/json",
     "transfer-encoding": "chunked",
-    "date": "Thu, 03 Dec 2026 04:59:51 GMT",
+    "date": "Thu, 03 Dec 2026 05:03:25 GMT",
     "keep-alive": "timeout=60",
     "connection": "keep-alive"
   },

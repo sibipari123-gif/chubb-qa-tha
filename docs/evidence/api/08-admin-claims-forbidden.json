@@ -2,7 +2,7 @@
   "label": "GET /api/admin/claims as claimant",
   "status": 403,
   "headers": {
-    "x-correlation-id": "ffb1cccd-4f54-4868-ae1a-21556d4eeb9d",
+    "x-correlation-id": "802f01f1-f6c0-49e1-82b2-3a24e580489c",
     "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
     "set-cookie": "XSRF-TOKEN=<redacted>",
     "www-authenticate": "Bearer error=\"insufficient_scope\", error_description=\"The request requires higher privileges than provided by the access token.\", error_uri=\"https://tools.ietf.org/html/rfc6750#section-3.1\"",
@@ -13,7 +13,7 @@
     "expires": "0",
     "x-frame-options": "DENY",
     "content-length": "0",
-    "date": "Thu, 03 Dec 2026 04:59:51 GMT",
+    "date": "Thu, 03 Dec 2026 05:03:25 GMT",
     "keep-alive": "timeout=60",
     "connection": "keep-alive"
   },

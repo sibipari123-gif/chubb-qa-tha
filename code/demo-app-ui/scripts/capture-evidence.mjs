@@ -226,7 +226,7 @@ async function captureApiEvidence() {
         secondRead: { totalClaims: second.totalClaims, cacheHit: second.cacheHit },
         note:
           'DEF-003: the first read after a flush is a miss (cacheHit=false) and the second read inside the ' +
-          '10-minute TTL should be a hit. Actual cacheHit=false again because the cached JSON cannot be ' +
+          '5-minute TTL should be a hit. Actual cacheHit=false again because the cached JSON cannot be ' +
           'deserialised into DashboardStats (claims-service logs "LinkedHashMap cannot be cast"). No key is ' +
           'evicted when claims change either, so fixing the serializer alone would expose stale totals.',
       },

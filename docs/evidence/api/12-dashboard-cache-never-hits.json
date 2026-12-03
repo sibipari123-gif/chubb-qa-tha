@@ -2,12 +2,12 @@
   "label": "Two consecutive GET /api/admin/dashboard/stats reads after a cache flush",
   "status": 200,
   "firstRead": {
-    "totalClaims": 64,
+    "totalClaims": 75,
     "cacheHit": false
   },
   "secondRead": {
-    "totalClaims": 64,
+    "totalClaims": 75,
     "cacheHit": false
   },
-  "note": "DEF-003: the first read after a flush is a miss (cacheHit=false) and the second read inside the 10-minute TTL should be a hit. Actual cacheHit=false again because the cached JSON cannot be deserialised into DashboardStats (claims-service logs \"LinkedHashMap cannot be cast\"). No key is evicted when claims change either, so fixing the serializer alone would expose stale totals."
+  "note": "DEF-003: the first read after a flush is a miss (cacheHit=false) and the second read inside the 5-minute TTL should be a hit. Actual cacheHit=false again because the cached JSON cannot be deserialised into DashboardStats (claims-service logs \"LinkedHashMap cannot be cast\"). No key is evicted when claims change either, so fixing the serializer alone would expose stale totals."
 }

@@ -2,7 +2,7 @@
   "label": "POST /api/claims with claimAmount 0",
   "status": 400,
   "headers": {
-    "x-correlation-id": "ed05c12b-0b55-4674-ac94-65cc0c07af49",
+    "x-correlation-id": "8ba0ed68-a6d9-45f9-b3d9-8b0ea050d096",
     "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
     "set-cookie": "XSRF-TOKEN=<redacted>",
     "x-content-type-options": "nosniff",
@@ -13,7 +13,7 @@
     "x-frame-options": "DENY",
     "content-type": "application/problem+json",
     "transfer-encoding": "chunked",
-    "date": "Thu, 03 Dec 2026 04:59:51 GMT",
+    "date": "Thu, 03 Dec 2026 05:03:25 GMT",
     "connection": "close"
   },
   "bodyLength": 217,
